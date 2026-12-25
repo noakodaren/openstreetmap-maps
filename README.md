@@ -9,3 +9,6 @@ As long as you follow the conditions above, you can do whatever you want with th
 # Maps
 ## Hemsedal Norway ski piste map
 ![map](./hemsedal.png)
+
+## Kläppen Sweden ski piste map
+![map](./kläppen.png)
